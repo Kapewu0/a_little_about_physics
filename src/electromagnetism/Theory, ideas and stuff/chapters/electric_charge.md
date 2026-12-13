@@ -1,4 +1,4 @@
-# <center> Electric charge <center>
+<h1 align="center">Electric charge</h1>
 
 Mentioned electric charge is a body's property to repel or attract other bodies due to their own electrical charges. Charge can be either positive or negative. If we consider two positively or two negatively charged objects, they will repel each other. contrast if charges on both objects are
 different they will attract each other. With this information we can consider three bodies - A, B and C. If A attracts B and A attracts C that means B will repel C, which is obvious without even thinking too much. Every particle in the universe has its counterpart for instance electron's (particle
