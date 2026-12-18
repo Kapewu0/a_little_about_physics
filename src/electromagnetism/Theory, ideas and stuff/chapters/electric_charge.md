@@ -15,4 +15,4 @@ Alright, we now know what means that charge is *conserved*. But what it means th
 experimenting with our surroundings. We could go even further by defining smaller units - quarks for hadrons (proton and neutron), whose electric charge is multiples of $`e/3`$. Proton for example is made from three quarks: two with charge $`2e/3`$ and one with charge $`-e/3`$. In contrast, neutron
 is made
 from one quark with
-charge $`2e/3`$ and two quarks with value $-e/3$. I will explain those concepts in more detail in later chapters. With knowledge that we have gained, we can define [Coulomb's Law](coulombs_law.md).
+charge $`2e/3`$ and two quarks with value $-e/3$. I will explain those concepts in more detail in later chapters. With knowledge that we have gained, we can define [Coulomb's Law](coulombs_law.md). 
