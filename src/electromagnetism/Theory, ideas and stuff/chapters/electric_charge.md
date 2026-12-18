@@ -1,7 +1,7 @@
 <h1 align="center">Electric charge</h1>
 Mentioned electric charge is a body's property to repel or attract other bodies due to their own electric charges. Charge can be either positive or negative. If we consider two positively or two negatively charged objects, they will repel each other. In contrast, if charges on both objects are
 different, they will attract each other. With this information we can consider three bodies - A, B and C. If A attracts B and A attracts C that means B repels C, which is obvious without even thinking too much. Every particle in the universe has its counterpart, for instance electron's (particle
-negatively charged with elemental value of $-e = - 1.602\cdot 10^{-19}\,[C] $)
+negatively charged with elemental value of $`-e = - 1.602\cdot 10^{-19}\,[C] `$) 
 antiparticle is called positron and proton's (particle positively charged with elemental value of $e = 1.602\cdot 10^{-19}\,[C]$) antiparticle is called antiproton. Besides, charge itself is *conserved* and *quantized*. What it means that charge is *conserved*? In isolated
 system
 net charge never changes. As you can assume isolated system is a system through whose boundaries no charge crosses. This doesn't necessarily mean we can't have more particles after some time in the system under consideration. We can for example have additional *n* electron and *n*
