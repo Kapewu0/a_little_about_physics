@@ -1,3 +1,5 @@
+extern crate core;
+
 pub mod electromagnetism;
 pub mod forces;
 pub mod vectors;
