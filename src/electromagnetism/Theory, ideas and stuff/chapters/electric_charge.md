@@ -8,7 +8,7 @@ net charge never changes. As you can assume isolated system is a system through 
 positrons
 after
 annihilation of gamma rays which emits those particles. Now we know that:
-> [!IMPORTANT]
+[!IMPORTANT]
 > **Total electric charge inside an isolated system, which is an algebraic sum of positive and negative charges, never changes.**
 
 Alright, we now know what means that charge is *conserved*. But what it means that charge is *quantized*? It means that charge of particle is unique and has only one magnitude. Like I have mentioned before, this charge is equal to $`e = 1.602\cdot 10^{-19}\,[C]`$ which value can be found by
